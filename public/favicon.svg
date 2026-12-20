@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="wax" cx="34%" cy="28%" r="80%">
+      <stop offset="0" stop-color="#d17a6f"/>
+      <stop offset=".38" stop-color="#a83b46"/>
+      <stop offset=".8" stop-color="#761d2b"/>
+      <stop offset="1" stop-color="#56121e"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5e3b4"/>
+      <stop offset="1" stop-color="#c7a05e"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0b2922"/>
+  <rect x="3.5" y="3.5" width="57" height="57" rx="11.5" fill="none" stroke="#c5a163" stroke-opacity=".65"/>
+  <circle cx="32" cy="32" r="21" fill="url(#wax)"/>
+  <circle cx="32" cy="32" r="17" fill="none" stroke="#f5d9c3" stroke-opacity=".38"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="1.6" stroke-linecap="round">
+    <path d="M32 20v24M21.6 26l20.8 12M42.4 26 21.6 38"/>
+    <path d="m32 23-2.6-2.4M32 23l2.6-2.4M32 41l-2.6 2.4M32 41l2.6 2.4"/>
+    <path d="m24.8 28.8-3.4-.4M24.8 28.8l.4-3.4M39.2 35.2l3.4.4M39.2 35.2l-.4 3.4"/>
+    <path d="m39.2 28.8 3.4-.4M39.2 28.8l-.4-3.4M24.8 35.2l-3.4.4M24.8 35.2l.4 3.4"/>
+  </g>
+  <circle cx="32" cy="32" r="2.3" fill="#f5e3b4"/>
+</svg>
